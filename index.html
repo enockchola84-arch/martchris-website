@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Martchris Investments Ltd | Mining, Engineering & Industrial Supplies</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Top Contact Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <span>Suite 74, Anchris House, Kitwe - Zambia</span>
+            <div class="top-contacts">
+                <a href="tel:+260966784719">+260 966 784 719</a> |
+                <a href="tel:+260978781900">+260 978 781 900</a> |
+                <a href="mailto:info@martchrisinv.com">info@martchrisinv.com</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="brand">
+                <img src="images/logo.jpeg" alt="Martchris Investments Logo" class="brand-logo" onerror="this.style.display='none'">
+                <div class="brand-text">
+                    <span class="company-name">MARTCHRIS</span>
+                    <span class="company-sub">INVESTMENTS LTD</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#services">Services & Supplies</a>
+                <a href="#policies">Safety & ESG</a>
+                <a href="#organization">Structure</a>
+                <a href="#contact" class="btn-nav">Get in Touch</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Full-Viewport Landing Page Hero Slideshow -->
+    <section id="home" class="hero-slider">
+        <div class="slides-container" id="slidesContainer">
+            
+            <!-- Slide 1 -->
+            <div class="slide active" style="background-image: url('images/1.jpg');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <span class="slide-badge slide-from-left">EST. 2003 • WHOLLY ZAMBIAN OWNED</span>
+                    <h1 class="slide-from-right">POWERING ZAMBIA'S MINING & INDUSTRIAL SECTOR</h1>
+                    <p class="slide-from-left">Delivering quality machinery, underground mining services, and reliable engineering solutions across the Copperbelt and beyond.</p>
+                    <div class="hero-btns slide-from-right">
+                        <a href="#services" class="btn btn-orange">Explore Capabilities</a>
+                        <a href="#contact" class="btn btn-outline">Request a Quote</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="slide" style="background-image: url('images/2.jpg');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <span class="slide-badge slide-from-right">UNDERGROUND & SURFACE OPERATIONS</span>
+                    <h1 class="slide-from-left">EXCELLENCE IN DRILLING, LABOUR HIRE & RIG CONSUMABLES</h1>
+                    <p class="slide-from-right">Specialized UG support, desludging, shotcreting, diamond drilling, and ISO-certified equipment backed by global manufacturers.</p>
+                    <div class="hero-btns slide-from-left">
+                        <a href="#services" class="btn btn-orange">Our Mining Services</a>
+                        <a href="#about" class="btn btn-outline">Our Mission</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide" style="background-image: url('images/3.jpg');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <span class="slide-badge slide-from-left">ELECTRO-MECHANICAL & CIVIL WORKS</span>
+                    <h1 class="slide-from-right">PRECISION ENGINEERING, INSTRUMENTATION & FIRE SAFETY</h1>
+                    <p class="slide-from-left">From HV/LV motors, substations, and VSDs to industrial pumps, Caterpillar spares, and ZEMA-compliant operations.</p>
+                    <div class="hero-btns slide-from-right">
+                        <a href="#contact" class="btn btn-orange">Contact Kitwe Office</a>
+                        <a href="#policies" class="btn btn-outline">Safety Standards</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Slider Controls -->
+        <button class="slider-arrow prev" id="prevSlide" aria-label="Previous Slide">&#10094;</button>
+        <button class="slider-arrow next" id="nextSlide" aria-label="Next Slide">&#10095;</button>
+        <div class="slider-dots" id="sliderDots"></div>
+
+        <!-- Dual-Direction Moving Ticker Strip -->
+        <div class="marquee-wrapper">
+            <div class="marquee-track move-left">
+                <span>MINING SERVICES &bull; LABOUR HIRE &bull; RIG CONSUMABLES &bull; ELECTRICAL SUPPLIES &bull; MECHANICAL SPARES &bull; INSTRUMENTATION &bull; FIRE SUPPRESSION &bull; CIVIL WORKS &bull; </span>
+                <span>MINING SERVICES &bull; LABOUR HIRE &bull; RIG CONSUMABLES &bull; ELECTRICAL SUPPLIES &bull; MECHANICAL SPARES &bull; INSTRUMENTATION &bull; FIRE SUPPRESSION &bull; CIVIL WORKS &bull; </span>
+            </div>
+            <div class="marquee-track move-right">
+                <span>DIAMOND DRILLING &bull; DESLUDGING &bull; SHOTCRETING &bull; CATERPILLAR SPARES &bull; SUBSTATION CONSTRUCTION &bull; PUMPS & VALVES &bull; CONVEYOR ACCESSORIES &bull; ZEMA COMPLIANT &bull; </span>
+                <span>DIAMOND DRILLING &bull; DESLUDGING &bull; SHOTCRETING &bull; CATERPILLAR SPARES &bull; SUBSTATION CONSTRUCTION &bull; PUMPS & VALVES &bull; CONVEYOR ACCESSORIES &bull; ZEMA COMPLIANT &bull; </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us, Mission, Vision & Goals -->
+    <section id="about" class="section bg-white">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">COMPANY OVERVIEW</span>
+                <h2>Built on Zambian Engineering Excellence</h2>
+                <div class="accent-bar"></div>
+            </div>
+
+            <div class="about-intro">
+                <p><strong>Martchris Investments Limited</strong> is a wholly Zambian owned company and incorporated 
+in line with the provisions contained in the Companies Act 388 of the Laws of Zambia. 
+It was registered in 2003
+The company aims at providing and installing quality machinery and instruments 
+used in a wide range of industries at an affordable price. Further, it aims at providing 
+quality works in construction, and in other areas of works and services it may be contacted to supply
+</p>
+                <p> <em></em>  <em></em></p>
+            </div>
+
+            <div class="mvg-grid">
+               <div class="mvg-grid">
+                <!-- Mission -->
+                <div class="mvg-card border-orange">
+                    <div class="mvg-img-wrapper">
+                        <img src="images/m1.jpg" alt="Martchris Investments Mission" class="mvg-img">
+                    </div>
+                    <div class="mvg-body">
+                        <div class="mvg-icon orange-bg">01</div>
+                        <h3>Our Mission</h3>
+                        <p>To grow a sustainable Zambia and offer opportunity for the development of our employees and communities, delivering to shareholders' expectations and contributing to the development of our world. Offering our clientele more cost-effective and reliable services, enabling a return on investment and business reinvestment growth through identifying new ways to better serve our customers.</p>
+                    </div>
+                </div>
+
+                <!-- Vision -->
+                <div class="mvg-card border-blue">
+                    <div class="mvg-img-wrapper">
+                        <img src="images/m3.jpg" alt="Martchris Investments Vision" class="mvg-img">
+                    </div>
+                    <div class="mvg-body">
+                        <div class="mvg-icon blue-bg">02</div>
+                        <h3>Our Vision</h3>
+                        <p>Our company aims at sourcing and fast delivery of genuine machinery/equipment parts from competent foreign companies at the most competitive prices and providing our clients with cost-effective solutions.</p>
+                    </div>
+                </div>
+
+                <!-- Strategic Goals -->
+                <div class="mvg-card border-orange">
+                    <div class="mvg-img-wrapper">
+                        <img src="images/m2.jpg" alt="Martchris Investments Core Goals and CSR" class="mvg-img">
+                    </div>
+                    <div class="mvg-body">
+                        <div class="mvg-icon orange-bg">03</div>
+                        <h3>Core Goals & CSR</h3>
+                        <ul>
+                            <li>Deliver ISO-certified machinery and zero-defect engineering installations.</li>
+                            <li>Drive continuous workforce skills improvement and safety excellence.</li>
+                            <li>Reinvest profits into local community development, clean water, and sanitation projects.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+  <!-- Services & Capabilities (Auto-Playing Slideshow) -->
+    <section id="services" class="section services-auto-slider">
+        <div class="container services-header-wrap">
+            <div class="section-header">
+                <span class="section-tag">CORE BUSINESS & CAPABILITIES</span>
+                <h2>Comprehensive Industrial & Mining Solutions</h2>
+                <div class="accent-bar"></div>
+            </div>
+        </div>
+
+        <div class="capability-slides-wrapper" id="capabilitySlider">
+
+            <!-- Slide 01: Instrumentation and Controls Engineering -->
+            <div class="capability-slide active" style="background-image: url('images/slide1.jpg');">
+                <div class="capability-overlay"></div>
+                <div class="container capability-inner">
+                    <div class="capability-card">
+                        <div class="capability-meta">
+                            <span class="capability-num">01 / 08</span>
+                            <span class="capability-tag">ENGINEERING & AUTOMATION</span>
+                        </div>
+                        <h3>INSTRUMENTATION AND CONTROLS ENGINEERING</h3>
+                        <ul class="capability-list">
+                            <li>HMI Design</li>
+                            <li>Detail Design</li>
+                            <li>Loop Diagrams</li>
+                            <li>Instrument Specifications</li>
+                            <li>Control System Architecture Development</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 02: Mechanical / Piping Engineering -->
+            <div class="capability-slide" style="background-image: url('images/slide2.jpg');">
+                <div class="capability-overlay"></div>
+                <div class="container capability-inner">
+                    <div class="capability-card">
+                        <div class="capability-meta">
+                            <span class="capability-num">02 / 08</span>
+                            <span class="capability-tag">HEAVY INDUSTRIAL SYSTEMS</span>
+                        </div>
+                        <h3>MECHANICAL / PIPING ENGINEERING</h3>
+                        <ul class="capability-list two-col">
+                            <li>Auxiliary Steam</li>
+                            <li>Pump Barge Design</li>
+                            <li>Pipe Stress Analysis</li>
+                            <li>Finite Element Analysis (FEA)</li>
+                            <li>Process Plant/ Equipment Layouts</li>
+                            <li>Power and Process System Design</li>
+                            <li>Pipe and Pumping System Analysis</li>
+                            <li>Detail Mechanical and Piping Design</li>
+                            <li>Computational Fluid Dynamics (CFD)</li>
+                            <li>Thermal Power Generation System Design</li>
+                            <li>Water Hammer and Fluid Transient Analysis</li>
+                            <li>3D Modeling/Rendering/ Virtual Walk-throughs</li>
+                            <li>ASME Pressure Part</li>
+                            <li>Pressure Piping Design and Registration</li>
+                            <li>Registration</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 03: Civil / Structural Engineering -->
+            <div class="capability-slide" style="background-image: url('images/slide3.jpg');">
+                <div class="capability-overlay"></div>
+                <div class="container capability-inner">
+                    <div class="capability-card">
+                        <div class="capability-meta">
+                            <span class="capability-num">03 / 08</span>
+                            <span class="capability-tag">INFRASTRUCTURE & FOUNDATIONS</span>
+                        </div>
+                        <h3>CIVIL / STRUCTURAL ENGINEERING</h3>
+                        <ul class="capability-list two-col">
+                            <li>Design Reviews</li>
+                            <li>Dynamic Analysis</li>
+                            <li>Constructability Reviews</li>
+                            <li>Structural Steel Design and Analysis</li>
+                            <li>Equipment and Building Foundations</li>
+                            <li>Existing Structure Analysis and Review</li>
+                            <li>Structural Steel Detailing and Shop Drawings</li>
+                            <li>Complete Concrete Above & Below Ground Design</li>
+                            <li>Energy Audits and Studies</li>
+                            <li>Steam and Power Balances</li>
+                            <li>Pump & Slurry System Calculations</li>
+                            <li>Roads & bridges</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 04: Fire Services -->
+            <div class="capability-slide" style="background-image: url('images/slide4.jpg');">
+                <div class="capability-overlay"></div>
+                <div class="container capability-inner">
+                    <div class="capability-card">
+                        <div class="capability-meta">
+                            <span class="capability-num">04 / 08</span>
+                            <span class="capability-tag">DETECTION & SUPPRESSION</span>
+                        </div>
+                        <h3>FIRE SERVICES</h3>
+                        <ul class="capability-list">
+                            <li>Supply of Fire Spare Parts</li>
+                            <li>Installation of All Types of Fire Detection Systems</li>
+                            <li>Installation of Fire Suppression Systems e.g FM200,Co2,Water and Dust Suppression</li>
+                            <li>Service of All Types of Fire Cylinders</li>
+                            <li>Refill of Gas for All Types of Fire Cylinders</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 05: Renewable Energy -->
+            <div class="capability-slide" style="background-image: url('images/slide5.jpg');">
+                <div class="capability-overlay"></div>
+                <div class="container capability-inner">
+                    <div class="capability-card">
+                        <div class="capability-meta">
+                            <span class="capability-num">05 / 08</span>
+                            <span class="capability-tag">CLEAN POWER & EFFICIENCY</span>
+                        </div>
+                        <h3>RENEWABLE ENERGY</h3>
+                        <ul class="capability-list">
+                            <li>Renewable Energy & self Generation</li>
+                            <li>Energy Efficiency</li>
+                            <li>Green Building design</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 06: Procurement and Contract Services -->
+            <div class="capability-slide" style="background-image: url('images/slide6.jpg');">
+                <div class="capability-overlay"></div>
+                <div class="container capability-inner">
+                    <div class="capability-card">
+                        <div class="capability-meta">
+                            <span class="capability-num">06 / 08</span>
+                            <span class="capability-tag">SUPPLY CHAIN & TENDERING</span>
+                        </div>
+                        <h3>PROCUREMENT AND CONTRACT SERVICES</h3>
+                        <ul class="capability-list">
+                            <li>Expediting</li>
+                            <li>Tender Evaluation</li>
+                            <li>Project Tendering Documentation</li>
+                            <li>Construction Contract Preparation</li>
+                            <li>Equipment Specification and Procurement</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 07: Products & Specialized Supplies -->
+            <div class="capability-slide" style="background-image: url('images/slide7.jpg');">
+                <div class="capability-overlay"></div>
+                <div class="container capability-inner">
+                    <div class="capability-card">
+                        <div class="capability-meta">
+                            <span class="capability-num">07 / 08</span>
+                            <span class="capability-tag">DETECTION INSTRUMENTS</span>
+                        </div>
+                        <h3>PRODUCTS & SPECIALIZED SUPPLIES</h3>
+                        <ul class="capability-list">
+                            <li>GAS DETECTOR TUBES – HIGH & LOW</li>
+                            <li>METAL DETECTOR-WATER FINDER- OKM & OTHER BRANDS</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 08: Quality Assurance / Quality Control -->
+            <div class="capability-slide" style="background-image: url('images/slide8.jpg');">
+                <div class="capability-overlay"></div>
+                <div class="container capability-inner">
+                    <div class="capability-card">
+                        <div class="capability-meta">
+                            <span class="capability-num">08 / 08</span>
+                            <span class="capability-tag">STANDARDS & COMPLIANCE</span>
+                        </div>
+                        <h3>QUALITY ASSURANCE / QUALITY CONTROL</h3>
+                        <ul class="capability-list">
+                            <li>Quality Audits</li>
+                            <li>Quality Planning</li>
+                            <li>Inspection and Test Plans</li>
+                            <li>Inspection Program Coordination</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Automatic Progress Bar (Visual Timer Only - No Buttons) -->
+            <div class="capability-progress-bar">
+                <div class="capability-progress-fill" id="capabilityProgress"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Safety, Environment & Human Rights -->
+    <section id="policies" class="section bg-navy text-white">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag">COMPLIANCE & GOVERNANCE</span>
+                <h2>Zero-Harm Safety, ZEMA Compliance & Human Rights</h2>
+                <div class="accent-bar"></div>
+            </div>
+
+            <div class="policy-grid">
+                <div class="policy-box">
+                    <div class="policy-tag">HSE POLICY</div>
+                    <h3>Occupational Health & Safety</h3>
+                    <p>Safe and quality work practice is the core driver of our operations. We equip our workforce with best-practice training, PPE, and leadership to eliminate workplace hazards and comply strictly with client and statutory mining safety regulations.</p>
+                </div>
+
+                <div class="policy-box">
+                    <div class="policy-tag">ENVIRONMENTAL AWARENESS</div>
+                    <h3>ZEMA Regulatory Compliance</h3>
+                    <p>Martchris Investments Limited strictly adheres to <strong>Zambia Environmental Management Agency (ZEMA)</strong> regulations and international environmental best practices—monitoring oil and chemical usage and ensuring safe hazardous waste disposal.</p>
+                </div>
+
+                <div class="policy-box">
+                    <div class="policy-tag">UN CONVENTION ALIGNED</div>
+                    <h3>Human Rights & Fair Labour</h3>
+                    <p>We uphold dignity, equal opportunity, and workplace privacy. We maintain a strict zero-tolerance policy against child or forced labour, guarantee medical care rights, and ensure full terminal benefits and non-discrimination for all personnel.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Organizational Structure -->
+    <section id="organization" class="section bg-white">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">LEADERSHIP & EXECUTION</span>
+                <h2>Organizational Structure</h2>
+                <div class="accent-bar"></div>
+            </div>
+
+            <div class="org-chart">
+                <div class="org-level">
+                    <div class="org-node ceo">Chief Executive Officer (CEO)</div>
+                </div>
+                <div class="org-connector-v"></div>
+                <div class="org-level directors">
+                    <div class="org-node">Marketing Director</div>
+                    <div class="org-node highlight-blue">Corporate Service Director</div>
+                    <div class="org-node">Finance Director</div>
+                </div>
+                <div class="org-connector-v"></div>
+                <div class="org-level">
+                    <div class="org-node highlight-orange">Project Manager</div>
+                </div>
+                <div class="org-connector-v"></div>
+                <div class="org-level operations">
+                    <div class="org-node">Logistics Manager</div>
+                    <div class="org-node">Site Supervisor</div>
+                    <div class="org-node">Materials Manager</div>
+                </div>
+            </div>
+            <p class="org-note">Supported by registered engineers in Civil, Mining, Electrical, Mechanical, and Instrumentation disciplines alongside dedicated technical field teams.</p>
+        </div>
+    </section>
+
+   <!-- Left Column: Head Office — Kitwe (Orange Background + White Big/Small Text) -->
+                <div class="contact-info orange-office-card">
+                    <h3 class="office-title-big">Head Office — Kitwe</h3>
+                    <p class="office-lead-small">Reach out to our engineering and procurement desk for equipment specifications, site assessments, and supply inquiries.</p>
+
+                    <!-- Physical & Postal Address + Embedded Map -->
+                    <div class="office-block">
+                        <span class="office-label-small">Physical &amp; Postal Address:</span>
+                        <p class="office-value-big">Suite 74, Anchris House<br>P.O. Box 22633, Kitwe - Zambia</p>
+
+                        <div class="office-map-box">
+                            <iframe
+                                title="Anchris House Kitwe Map"
+                                src="https://www.google.com/maps?q=Anchris+House+Kitwe+Zambia&output=embed"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                allowfullscreen>
+                            </iframe>
+                            <a class="map-link-small" href="https://www.google.com/maps/search/?api=1&query=Anchris+House+Kitwe+Zambia" target="_blank" rel="noopener noreferrer">
+                                Open Larger Map &#8599;
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Lines -> Direct WhatsApp Links -->
+                    <div class="office-block">
+                        <span class="office-label-small">Mobile Lines (WhatsApp):</span>
+                        <div class="office-links-big">
+                            <a href="https://wa.me/260966784719?text=Hello%20Martchris%20Investments%20Ltd%2C%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" rel="noopener noreferrer">0966 784 719</a>
+                            <span class="link-sep-small">/</span>
+                            <a href="https://wa.me/260978781900?text=Hello%20Martchris%20Investments%20Ltd%2C%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" rel="noopener noreferrer">0978 781 900</a>
+                        </div>
+                        <span class="office-hint-small">Tap a number to chat directly on WhatsApp</span>
+                    </div>
+
+                    <!-- Tel / Fax -->
+                    <div class="office-block">
+                        <span class="office-label-small">Tel / Fax:</span>
+                        <p class="office-value-big">
+                            <a href="tel:+260212225824">+260 212 225824</a>
+                        </p>
+                    </div>
+
+                    <!-- Email Addresses -> Direct Mailto Links -->
+                    <div class="office-block">
+                        <span class="office-label-small">Email Addresses:</span>
+                        <div class="office-links-stack">
+                            <a class="office-email-big" href="mailto:info@martchrisinv.com">info@martchrisinv.com</a>
+                            <a class="office-email-big" href="mailto:martchrisinv@gmail.com">martchrisinv@gmail.com</a>
+                        </div>
+                        <span class="office-hint-small">Tap an email to open your mail app directly</span>
+                    </div>
+                </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>
+                <h4>MARTCHRIS INVESTMENTS LIMITED</h4>
+                <p>Mining Services, Labour Hire, Rig Consumables, Electrical & Mechanical Engineering Supplies.</p>
+            </div>
+            <div class="footer-right">
+                <p>&copy; <span id="year"></span> Martchris Investments Ltd. Incorporated under Companies Act 388 of Zambia.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
